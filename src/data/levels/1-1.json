@@ -1,0 +1,300 @@
+{
+  "id": "1-1",
+  "traySize": 7,
+  "kinds": ["cat", "leaf", "star", "cake", "fish", "ball"],
+  "tiles": [
+    {
+      "id": "cat-1",
+      "kind": "cat"
+    },
+    {
+      "id": "cat-2",
+      "kind": "cat"
+    },
+    {
+      "id": "cat-3",
+      "kind": "cat"
+    },
+    {
+      "id": "cat-4",
+      "kind": "cat"
+    },
+    {
+      "id": "cat-5",
+      "kind": "cat"
+    },
+    {
+      "id": "cat-6",
+      "kind": "cat"
+    },
+    {
+      "id": "cat-7",
+      "kind": "cat"
+    },
+    {
+      "id": "cat-8",
+      "kind": "cat"
+    },
+    {
+      "id": "cat-9",
+      "kind": "cat"
+    },
+    {
+      "id": "cat-10",
+      "kind": "cat"
+    },
+    {
+      "id": "cat-11",
+      "kind": "cat"
+    },
+    {
+      "id": "cat-12",
+      "kind": "cat"
+    },
+    {
+      "id": "leaf-1",
+      "kind": "leaf"
+    },
+    {
+      "id": "leaf-2",
+      "kind": "leaf"
+    },
+    {
+      "id": "leaf-3",
+      "kind": "leaf"
+    },
+    {
+      "id": "leaf-4",
+      "kind": "leaf"
+    },
+    {
+      "id": "leaf-5",
+      "kind": "leaf"
+    },
+    {
+      "id": "leaf-6",
+      "kind": "leaf"
+    },
+    {
+      "id": "leaf-7",
+      "kind": "leaf"
+    },
+    {
+      "id": "leaf-8",
+      "kind": "leaf"
+    },
+    {
+      "id": "leaf-9",
+      "kind": "leaf"
+    },
+    {
+      "id": "leaf-10",
+      "kind": "leaf"
+    },
+    {
+      "id": "leaf-11",
+      "kind": "leaf"
+    },
+    {
+      "id": "leaf-12",
+      "kind": "leaf"
+    },
+    {
+      "id": "star-1",
+      "kind": "star"
+    },
+    {
+      "id": "star-2",
+      "kind": "star"
+    },
+    {
+      "id": "star-3",
+      "kind": "star"
+    },
+    {
+      "id": "star-4",
+      "kind": "star"
+    },
+    {
+      "id": "star-5",
+      "kind": "star"
+    },
+    {
+      "id": "star-6",
+      "kind": "star"
+    },
+    {
+      "id": "star-7",
+      "kind": "star"
+    },
+    {
+      "id": "star-8",
+      "kind": "star"
+    },
+    {
+      "id": "star-9",
+      "kind": "star"
+    },
+    {
+      "id": "star-10",
+      "kind": "star"
+    },
+    {
+      "id": "star-11",
+      "kind": "star"
+    },
+    {
+      "id": "star-12",
+      "kind": "star"
+    },
+    {
+      "id": "cake-1",
+      "kind": "cake"
+    },
+    {
+      "id": "cake-2",
+      "kind": "cake"
+    },
+    {
+      "id": "cake-3",
+      "kind": "cake"
+    },
+    {
+      "id": "cake-4",
+      "kind": "cake"
+    },
+    {
+      "id": "cake-5",
+      "kind": "cake"
+    },
+    {
+      "id": "cake-6",
+      "kind": "cake"
+    },
+    {
+      "id": "cake-7",
+      "kind": "cake"
+    },
+    {
+      "id": "cake-8",
+      "kind": "cake"
+    },
+    {
+      "id": "cake-9",
+      "kind": "cake"
+    },
+    {
+      "id": "cake-10",
+      "kind": "cake"
+    },
+    {
+      "id": "cake-11",
+      "kind": "cake"
+    },
+    {
+      "id": "cake-12",
+      "kind": "cake"
+    },
+    {
+      "id": "fish-1",
+      "kind": "fish"
+    },
+    {
+      "id": "fish-2",
+      "kind": "fish"
+    },
+    {
+      "id": "fish-3",
+      "kind": "fish"
+    },
+    {
+      "id": "fish-4",
+      "kind": "fish"
+    },
+    {
+      "id": "fish-5",
+      "kind": "fish"
+    },
+    {
+      "id": "fish-6",
+      "kind": "fish"
+    },
+    {
+      "id": "fish-7",
+      "kind": "fish"
+    },
+    {
+      "id": "fish-8",
+      "kind": "fish"
+    },
+    {
+      "id": "fish-9",
+      "kind": "fish"
+    },
+    {
+      "id": "fish-10",
+      "kind": "fish"
+    },
+    {
+      "id": "fish-11",
+      "kind": "fish"
+    },
+    {
+      "id": "fish-12",
+      "kind": "fish"
+    },
+    {
+      "id": "ball-1",
+      "kind": "ball"
+    },
+    {
+      "id": "ball-2",
+      "kind": "ball"
+    },
+    {
+      "id": "ball-3",
+      "kind": "ball"
+    },
+    {
+      "id": "ball-4",
+      "kind": "ball"
+    },
+    {
+      "id": "ball-5",
+      "kind": "ball"
+    },
+    {
+      "id": "ball-6",
+      "kind": "ball"
+    },
+    {
+      "id": "ball-7",
+      "kind": "ball"
+    },
+    {
+      "id": "ball-8",
+      "kind": "ball"
+    },
+    {
+      "id": "ball-9",
+      "kind": "ball"
+    },
+    {
+      "id": "ball-10",
+      "kind": "ball"
+    },
+    {
+      "id": "ball-11",
+      "kind": "ball"
+    },
+    {
+      "id": "ball-12",
+      "kind": "ball"
+    }
+  ],
+  "meta": {
+    "theme": "default",
+    "seed": 10011,
+    "phase": "early"
+  }
+}

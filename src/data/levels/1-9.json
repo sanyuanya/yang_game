@@ -1,0 +1,313 @@
+{
+  "id": "1-9",
+  "traySize": 7,
+  "kinds": [
+    "cat",
+    "leaf",
+    "star",
+    "cake",
+    "fish",
+    "ball",
+    "carrot",
+    "clover",
+    "moon",
+    "cherry",
+    "crown",
+    "heart"
+  ],
+  "tiles": [
+    {
+      "id": "cat-1",
+      "kind": "cat"
+    },
+    {
+      "id": "cat-2",
+      "kind": "cat"
+    },
+    {
+      "id": "cat-3",
+      "kind": "cat"
+    },
+    {
+      "id": "cat-4",
+      "kind": "cat"
+    },
+    {
+      "id": "cat-5",
+      "kind": "cat"
+    },
+    {
+      "id": "cat-6",
+      "kind": "cat"
+    },
+    {
+      "id": "leaf-1",
+      "kind": "leaf"
+    },
+    {
+      "id": "leaf-2",
+      "kind": "leaf"
+    },
+    {
+      "id": "leaf-3",
+      "kind": "leaf"
+    },
+    {
+      "id": "leaf-4",
+      "kind": "leaf"
+    },
+    {
+      "id": "leaf-5",
+      "kind": "leaf"
+    },
+    {
+      "id": "leaf-6",
+      "kind": "leaf"
+    },
+    {
+      "id": "star-1",
+      "kind": "star"
+    },
+    {
+      "id": "star-2",
+      "kind": "star"
+    },
+    {
+      "id": "star-3",
+      "kind": "star"
+    },
+    {
+      "id": "star-4",
+      "kind": "star"
+    },
+    {
+      "id": "star-5",
+      "kind": "star"
+    },
+    {
+      "id": "star-6",
+      "kind": "star"
+    },
+    {
+      "id": "cake-1",
+      "kind": "cake"
+    },
+    {
+      "id": "cake-2",
+      "kind": "cake"
+    },
+    {
+      "id": "cake-3",
+      "kind": "cake"
+    },
+    {
+      "id": "cake-4",
+      "kind": "cake"
+    },
+    {
+      "id": "cake-5",
+      "kind": "cake"
+    },
+    {
+      "id": "cake-6",
+      "kind": "cake"
+    },
+    {
+      "id": "fish-1",
+      "kind": "fish"
+    },
+    {
+      "id": "fish-2",
+      "kind": "fish"
+    },
+    {
+      "id": "fish-3",
+      "kind": "fish"
+    },
+    {
+      "id": "fish-4",
+      "kind": "fish"
+    },
+    {
+      "id": "fish-5",
+      "kind": "fish"
+    },
+    {
+      "id": "fish-6",
+      "kind": "fish"
+    },
+    {
+      "id": "ball-1",
+      "kind": "ball"
+    },
+    {
+      "id": "ball-2",
+      "kind": "ball"
+    },
+    {
+      "id": "ball-3",
+      "kind": "ball"
+    },
+    {
+      "id": "ball-4",
+      "kind": "ball"
+    },
+    {
+      "id": "ball-5",
+      "kind": "ball"
+    },
+    {
+      "id": "ball-6",
+      "kind": "ball"
+    },
+    {
+      "id": "carrot-1",
+      "kind": "carrot"
+    },
+    {
+      "id": "carrot-2",
+      "kind": "carrot"
+    },
+    {
+      "id": "carrot-3",
+      "kind": "carrot"
+    },
+    {
+      "id": "carrot-4",
+      "kind": "carrot"
+    },
+    {
+      "id": "carrot-5",
+      "kind": "carrot"
+    },
+    {
+      "id": "carrot-6",
+      "kind": "carrot"
+    },
+    {
+      "id": "clover-1",
+      "kind": "clover"
+    },
+    {
+      "id": "clover-2",
+      "kind": "clover"
+    },
+    {
+      "id": "clover-3",
+      "kind": "clover"
+    },
+    {
+      "id": "clover-4",
+      "kind": "clover"
+    },
+    {
+      "id": "clover-5",
+      "kind": "clover"
+    },
+    {
+      "id": "clover-6",
+      "kind": "clover"
+    },
+    {
+      "id": "moon-1",
+      "kind": "moon"
+    },
+    {
+      "id": "moon-2",
+      "kind": "moon"
+    },
+    {
+      "id": "moon-3",
+      "kind": "moon"
+    },
+    {
+      "id": "moon-4",
+      "kind": "moon"
+    },
+    {
+      "id": "moon-5",
+      "kind": "moon"
+    },
+    {
+      "id": "moon-6",
+      "kind": "moon"
+    },
+    {
+      "id": "cherry-1",
+      "kind": "cherry"
+    },
+    {
+      "id": "cherry-2",
+      "kind": "cherry"
+    },
+    {
+      "id": "cherry-3",
+      "kind": "cherry"
+    },
+    {
+      "id": "cherry-4",
+      "kind": "cherry"
+    },
+    {
+      "id": "cherry-5",
+      "kind": "cherry"
+    },
+    {
+      "id": "cherry-6",
+      "kind": "cherry"
+    },
+    {
+      "id": "crown-1",
+      "kind": "crown"
+    },
+    {
+      "id": "crown-2",
+      "kind": "crown"
+    },
+    {
+      "id": "crown-3",
+      "kind": "crown"
+    },
+    {
+      "id": "crown-4",
+      "kind": "crown"
+    },
+    {
+      "id": "crown-5",
+      "kind": "crown"
+    },
+    {
+      "id": "crown-6",
+      "kind": "crown"
+    },
+    {
+      "id": "heart-1",
+      "kind": "heart"
+    },
+    {
+      "id": "heart-2",
+      "kind": "heart"
+    },
+    {
+      "id": "heart-3",
+      "kind": "heart"
+    },
+    {
+      "id": "heart-4",
+      "kind": "heart"
+    },
+    {
+      "id": "heart-5",
+      "kind": "heart"
+    },
+    {
+      "id": "heart-6",
+      "kind": "heart"
+    }
+  ],
+  "meta": {
+    "theme": "default",
+    "seed": 10019,
+    "phase": "late"
+  }
+}
